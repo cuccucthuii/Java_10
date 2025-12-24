@@ -1,7 +1,6 @@
 package HomeWork.Xs02;
 
 public class Motorcycle extends MotorVehicle{
-    public int speed = 200;
     public void startEngine(){
         super.startEngine();
         System.out.println("Honda (Motorcycle) engine start: Brum Brum!");
@@ -15,7 +14,6 @@ public class Motorcycle extends MotorVehicle{
     public void move()
     {
         System.out.println("Motorcycle is moving");
-        move(speed);
     }
 
     @Override

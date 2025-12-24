@@ -1,7 +1,6 @@
 package HomeWork.Xs02;
 
 public class Car extends MotorVehicle{
-    public int speed = 299;
 
     public void startEngine(){
         super.startEngine();
@@ -15,7 +14,6 @@ public class Car extends MotorVehicle{
     @Override
     public void move(){
         System.out.println("Toyota (Car) is moving");
-        move(speed);
     }
 
     @Override

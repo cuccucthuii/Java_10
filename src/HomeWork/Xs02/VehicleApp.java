@@ -1,5 +1,7 @@
 package HomeWork.Xs02;
 
+import HomeWork.Xs01.Cat;
+
 import java.util.Scanner;
 
 public class VehicleApp {
@@ -112,7 +114,16 @@ public class VehicleApp {
         }
 
         for (int i = 0; i < currentIndex; i++) {
-            arrVehicle[i].move();
+            if (arrVehicle[i] instanceof Car){
+                arrVehicle[i].move();
+                arrVehicle[i].move(20);
+            }else if (arrVehicle[i] instanceof Truck){
+                arrVehicle[i].move();
+                arrVehicle[i].move(50);
+            }else if (arrVehicle[i] instanceof Motorcycle){
+                arrVehicle[i].move();
+                arrVehicle[i].move(70);
+            }
         }
     }
 
